@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Lista de Tareas</h1>
+    <p>Gestiona tu día · JS + DOM</p>
+  </header>
+
+  <div class="card">
+    <!-- Formulario -->
+    <div class="form-row">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Nueva tarea..."
+        autocomplete="off"
+      />
+      <button id="btn-add">Agregar</button>
+    </div>
+    <p id="error-msg"></p>
+
+    <!-- Estadísticas -->
+    <div class="stats">
+      <div>Total: <span id="count-total">0</span></div>
+      <div>Completadas: <span id="count-done">0</span></div>
+    </div>
+
+    <!-- Lista dinámica -->
+    <ul id="task-list">
+      <!-- Las tareas se renderizan aquí con JS -->
+    </ul>
+
+    <div class="empty-state" id="empty-state">
+      <div class="icon">📋</div>
+      <p>Sin tareas aún. ¡Agrega la primera!</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
